@@ -1,14 +1,45 @@
 <!DOCTYPE html>
-<html lang="he">
+<html lang="he" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>My Video</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הסרטון שלי</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      border-radius: 16px;
+    }
+  </style>
 </head>
-<body style="text-align:center;font-family:Arial">
 
-  <video width="800" controls>
-    <source src="video.mp4" type="video/mp4">
-  </video>
+<body>
+  <div class="container">
+    <h1>שְׁתַלְתֶּם נִגּוּנִים</h1>
 
+    <iframe
+      src="https://www.youtube.com/embed/7iSXwivyJds"
+      title="שְׁתַלְתֶּם נִגּוּנִים"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
 </body>
 </html>
